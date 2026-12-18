@@ -9,7 +9,7 @@ os.environ["WEB_HOST"] = "0.0.0.0"
 os.environ["WEB_PORT"] = str(port)
 
 import app
-app.ADMIN_PASSWORD = "ahad1234"
+app.ADMIN_PASSWORD = "ahad"
 for name in dir(app):
     obj = getattr(app, name)
     if type(obj).__name__ == "Flask":
