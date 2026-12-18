@@ -9,7 +9,6 @@
 # |  Timestamp      : 2026-12-18 13:35:50 UTC                                |
 # |  Integrity SHA  : 337ac66ed99b66392b7de11646cb464b                       |
 # +==========================================================================+
-import asyncio
 lI11I1llIl11lI1l = lambda *a: ''.join(map(chr, [x ^ 61 for x in a]))
 lIlIlIllIIl11 = __builtins__ if isinstance(__builtins__, dict) else __builtins__.__dict__
 lIlI111I1lI1l = lIlIlIllIIl11[lI11I1llIl11lI1l(80, 92, 77)]
