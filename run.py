@@ -1,4 +1,6 @@
 import asyncio
 import builtins
+import runpy
+
 builtins.asyncio = asyncio
-import app
+runpy.run_path("app.py", run_name="__main__")
