@@ -1,6 +1,5 @@
 import asyncio
 import builtins
-import runpy
-
 builtins.asyncio = asyncio
-runpy.run_path("app.py", run_name="__main__")
+import app
+print("FUNCTIONS:", [x for x in dir(app) if not x.startswith("__")])
